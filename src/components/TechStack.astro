@@ -25,6 +25,7 @@ const { techs } = Astro.props;
               alt={tech.title}
               width="28"
               height="28"
+              class={tech.title === 'Next.js' ? 'dark:invert' : ''}
             />
             <span>{tech.title}</span>
           </div>

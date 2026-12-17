@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="p-hyrd" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#022c22"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#p-hyrd)"/>
+  <circle cx="400" cy="290" r="170" fill="#10b981" fill-opacity="0.24" filter="blur(60px)"/>
+  <rect x="130" y="90" width="540" height="365" rx="16" fill="#0b221a" stroke="#10b981" stroke-width="3.5" fill-opacity="0.9"/>
+  <!-- Header -->
+  <rect x="130" y="90" width="540" height="42" rx="16" fill="#0f2e23"/>
+  <circle cx="160" cy="111" r="6" fill="#ef4444"/>
+  <circle cx="180" cy="111" r="6" fill="#f59e0b"/>
+  <circle cx="200" cy="111" r="6" fill="#10b981"/>
+  <text x="400" y="116" font-family="monospace" font-size="13" fill="#6ee7b7" text-anchor="middle">HYRD · Gemini Live API Voice Session</text>
+  <!-- Left: Voice Interviewer -->
+  <rect x="160" y="152" width="275" height="235" rx="12" fill="#091a14" stroke="#34d399" stroke-width="1.5"/>
+  <circle cx="297" cy="212" r="34" fill="#10b981" fill-opacity="0.2" stroke="#34d399" stroke-width="2.5"/>
+  <path d="M 288,203 A 9,9 0 0,1 306,203 V 219 A 9,9 0 0,1 288,219 Z" fill="#34d399"/>
+  <path d="M 281,215 A 16,16 0 0,0 313,215" stroke="#34d399" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <line x1="297" y1="231" x2="297" y2="241" stroke="#34d399" stroke-width="2.5"/>
+  <!-- 24-kHz PCM Waveform -->
+  <path d="M 185,284 L 200,268 L 215,300 L 230,256 L 245,308 L 260,264 L 275,296 L 290,252 L 305,304 L 320,260 L 335,298 L 350,266 L 365,294 L 380,272 L 395,290 L 410,278" fill="none" stroke="#6ee7b7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="297" y="336" font-family="monospace" font-size="11.5" fill="#a7f3d0" text-anchor="middle">24-kHz PCM Bidirectional Audio</text>
+  <text x="297" y="362" font-family="monospace" font-size="11" fill="#6ee7b7" text-anchor="middle">WebSockets · Sync Transcripts</text>
+  <!-- Right: ATS Scoring Engine -->
+  <rect x="452" y="152" width="188" height="235" rx="12" fill="#091a14" stroke="#10b981" stroke-width="1.5"/>
+  <text x="546" y="180" font-family="sans-serif" font-size="13" font-weight="bold" fill="#6ee7b7" text-anchor="middle">ATS Score Engine</text>
+  <circle cx="546" cy="240" r="36" fill="none" stroke="#064e3b" stroke-width="7"/>
+  <circle cx="546" cy="240" r="36" fill="none" stroke="#34d399" stroke-width="7" stroke-dasharray="198 226" stroke-linecap="round"/>
+  <text x="546" y="246" font-family="sans-serif" font-size="20" font-weight="bold" fill="#ffffff" text-anchor="middle">92/100</text>
+  <text x="546" y="304" font-family="monospace" font-size="11" fill="#a7f3d0" text-anchor="middle">6 Weighted Dimensions</text>
+  <text x="546" y="328" font-family="monospace" font-size="11" fill="#a7f3d0" text-anchor="middle">9 Compatibility Checks</text>
+  <text x="546" y="352" font-family="monospace" font-size="11" fill="#6ee7b7" text-anchor="middle">Resume + GitHub Fusion</text>
+  <!-- Bottom Footer -->
+  <text x="160" y="426" font-family="monospace" font-size="12" fill="#a7f3d0">React · Express · PostgreSQL · Prisma · Gemini Live API · Better Auth</text>
+  <text x="400" y="518" font-family="sans-serif" font-size="32" font-weight="bold" fill="#ffffff" text-anchor="middle">HYRD</text>
+  <text x="400" y="556" font-family="sans-serif" font-size="18" fill="#a7f3d0" text-anchor="middle">AI Interviewer &amp; Career Intelligence Platform</text>
+</svg>

@@ -129,12 +129,20 @@ const { object: project } = await cosmic.objects
           </div>
           <TechStack techs={project.metadata.tech_stack} />
           <div class="sm:space-x-4">
-            <a href={project.metadata.live_link}>
+            <a
+              href={project.metadata.live_link}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               <Button variant={'secondary'}
                 ><Icon iconName="FiGlobe" client:load />Visit Site</Button
               >
             </a>
-            <a href={project.metadata.github_repo}>
+            <a
+              href={project.metadata.github_repo}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               <Button variant={'secondary'}
                 ><Icon iconName="FiGithub" client:load />View on Github</Button
               >

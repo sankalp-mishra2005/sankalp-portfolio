@@ -1,9 +1,9 @@
 import type { Message } from './lib/types'
 
 export const roles = [
-  'Frontend Developer',
   'Backend Developer',
-  'AI Agent Builder'
+  'Full-Stack Engineer',
+  'AI & Systems Builder'
 ]
 
 export const messages: Message[][] = [

@@ -4,9 +4,9 @@ export const personalDetails = {
     imgix_url: "/pfp.jpg"
   },
   roles: [
-    { role: "MERN Stack Developer" },
-    { role: "Spring Boot Engineer" },
-    { role: "AI & ML Specialist" }
+    { role: "Backend & Systems Engineer" },
+    { role: "Full-Stack Developer" },
+    { role: "AI & GenAI Engineer" }
   ],
   highlights: [
     { image: { url: "/highlights/high1.svg" } },
@@ -20,29 +20,28 @@ export const aboutData = {
   picture: {
     url: "/pfp.jpg"
   },
-  role: "AI & ML & Full Stack Developer",
+  role: "Backend & AI Systems Developer",
   location: "Bhilai, India",
-  resume: "/Sankalp_resume.pdf",
-  description: `I'm a software developer based in India, passionate about building scalable, secure, and intelligent applications. My expertise spans full-stack engineering and artificial intelligence, with a focus on MERN stack, Spring Boot, Python, and machine learning models.
+  resume: "/Sankalp_Mishra_Resume.pdf",
+  description: `I'm a final-year CSE (AI & ML) student based in India with hands-on experience building backend services, event-driven systems, deployment infrastructure, and LLM-powered applications.
 
-I love building systems that combine intelligent algorithms with robust, clean software architectures. What began as a curiosity about artificial intelligence and programming quickly evolved into a commitment to engineering high-performance solutions that solve complex real-world problems.
+I enjoy architecting reliable systems where clean software engineering meets practical AI — separating event ingestion, real-time streaming, and analytical storage while keeping developer and user workflows fast and intuitive.
 
-From developing gesture-controlled touchless drawing platforms to AI mock interviewing systems and automated cloud deployment tools, I enjoy translating complex technical challenges into user-centric products. I focus on developing modular RESTful APIs, optimized databases, and clean, responsive interfaces.
+From building **DevDeploy**, a 5-service distributed deployment platform powered by Kafka, ClickHouse, Docker, and AWS ECS Fargate, to **ReviewPulse**, an event-driven AI GitHub PR reviewer, and **HYRD**, a real-time Gemini Live API voice interviewer with an ATS scoring engine, I love turning complex infrastructure and AI ideas into shipped products.
 
-With strong attention to detail, efficiency, and code quality, I strive to build reliable products and form strong collaborative connections with teams and clients.`,
+At Steel Authority of India Limited (SAIL), I owned the normalized 8-table Oracle database architecture and Chart.js reporting dashboards for plant operations across 3 BSP units, earning an **Excellent** rating.`,
   signature: {
     url: "/signature.svg"
   },
   experiences: [
     {
       start_at: "2026-06-01",
-      end_at: undefined,
-      company: "Steel Authority of India Limited (SAIL)",
-      role: "Project Trainee Intern",
-      job_description: `* Engineered an enterprise Employee Management System utilizing **Spring Boot** and **Oracle Database**, streamlining record-keeping processes.
-* Architected secure, modular **RESTful APIs** to facilitate seamless employee data transactions and optimize database performance.
-* Implemented modular layered architecture with **Spring Data JPA** integration, ensuring high maintainability and system robustness.
-* Executed comprehensive testing and API debugging via **Postman**, adhering to industrial development standards.`,
+      end_at: "2026-08-31",
+      company: "Steel Authority of India Limited (SAIL), Bhilai Steel Plant",
+      role: "Project Trainee Intern · Database & Frontend (Rated Excellent)",
+      job_description: `* Collaborated on a delay and operational reporting system supporting **3 BSP units**: Plate Mill, Steel Melting Shop (SMS), and CO CCD.
+* Owned database architecture: designed a normalized **8-table Oracle schema**, defined relational constraints, added **3 indexes**, and created **SQL views** for on-read plant KPI calculations.
+* Built **JavaScript** and **Chart.js** dashboards consuming teammates' **Java 17 / Spring Boot REST APIs** to visualize shift-wise delays and support daily, monthly, financial-year, and custom reports with **PDF / Excel exports**.`,
       company_logo: {
         url: "/companies/sail.png"
       }
@@ -53,7 +52,7 @@ With strong attention to detail, efficiency, and code quality, I strive to build
       start_at: "2023-08-01",
       end_at: "2027-05-30",
       institution: "Vellore Institute of Technology",
-      course: "B.Tech in Computer Science and Engineering (AI & ML Specialization)",
+      course: "B.Tech. in Computer Science and Engineering (AI & ML Specialization) · CGPA: 7.8/10",
       institution_logo: {
         url: "/education/vit.png"
       }
@@ -61,24 +60,24 @@ With strong attention to detail, efficiency, and code quality, I strive to build
   ],
   services: [
     {
-      title: "Full-Stack Development",
-      description: "Building robust, scalable applications using React, Node.js, Express, and Spring Boot.",
-      icon: "FiCode"
+      title: "Backend & Distributed Systems",
+      description: "Architecting event-driven services, REST APIs, and real-time WebSocket pipelines using Node.js, Express, Kafka, and Docker.",
+      icon: "FiServer"
     },
     {
-      title: "AI & Machine Learning",
-      description: "Developing computer vision and predictive models using Python, OpenCV, and Flask.",
+      title: "AI & GenAI Applications",
+      description: "Building real-time voice agents and automated developer tools with Gemini API, Gemini Live API, and Scikit-learn.",
       icon: "FiCpu"
     },
     {
-      title: "Database Management",
-      description: "Designing and optimizing databases using MongoDB, SQL, and Oracle Database.",
+      title: "Database Architecture",
+      description: "Designing normalized schemas, indexes, and analytical pipelines across PostgreSQL, Oracle Database, ClickHouse, and SQLite.",
       icon: "FiDatabase"
     },
     {
-      title: "API & System Design",
-      description: "Architecting and testing RESTful APIs with clean, modular layered architecture.",
-      icon: "FiLayers"
+      title: "Full-Stack Web Engineering",
+      description: "Shipping responsive dashboards and production web apps with React, Next.js, TypeScript, Prisma, and Tailwind CSS.",
+      icon: "FiCode"
     }
   ]
 }
@@ -123,92 +122,139 @@ export const socialsData = [
 ]
 
 export const skillsData = [
-  { slug: "cpp", title: "C++", metadata: { logo: { url: "/skills/cpp.svg" } } },
-  { slug: "python", title: "Python", metadata: { logo: { url: "/skills/python.svg" } } },
-  { slug: "javascript", title: "JavaScript", metadata: { logo: { url: "/skills/javascript.svg" } } },
-  { slug: "java", title: "Java", metadata: { logo: { url: "/skills/java.svg" } } },
-  { slug: "react", title: "React.js", metadata: { logo: { url: "/skills/react.svg" } } },
-  { slug: "nodejs", title: "Node.js", metadata: { logo: { url: "/skills/nodejs.svg" } } },
-  { slug: "springboot", title: "Spring Boot", metadata: { logo: { url: "/skills/springboot.svg" } } },
-  { slug: "mongodb", title: "MongoDB", metadata: { logo: { url: "/skills/mongodb.svg" } } },
-  { slug: "sql", title: "SQL", metadata: { logo: { url: "/skills/sql.svg" } } },
-  { slug: "git", title: "Git", metadata: { logo: { url: "/skills/git.svg" } } },
-  { slug: "aws", title: "AWS", metadata: { logo: { url: "/skills/aws.svg" } } },
-  { slug: "nextjs", title: "Next.js", metadata: { logo: { url: "/skills/nextjs.svg" } } },
   { slug: "typescript", title: "TypeScript", metadata: { logo: { url: "/skills/typescript.svg" } } },
-  { slug: "tailwind", title: "Tailwind", metadata: { logo: { url: "/skills/tailwind.svg" } } },
-  { slug: "supabase", title: "Supabase", metadata: { logo: { url: "/skills/supabase.svg" } } },
+  { slug: "nodejs", title: "Node.js", metadata: { logo: { url: "/skills/nodejs.svg" } } },
+  { slug: "nextjs", title: "Next.js", metadata: { logo: { url: "/skills/nextjs.svg" } } },
+  { slug: "react", title: "React.js", metadata: { logo: { url: "/skills/react.svg" } } },
+  { slug: "express", title: "Express.js", metadata: { logo: { url: "/skills/express.svg" } } },
+  { slug: "kafka", title: "Kafka", metadata: { logo: { url: "/skills/kafka.svg" } } },
+  { slug: "clickhouse", title: "ClickHouse", metadata: { logo: { url: "/skills/clickhouse.svg" } } },
   { slug: "postgresql", title: "PostgreSQL", metadata: { logo: { url: "/skills/postgresql.svg" } } },
-  { slug: "docker", title: "Docker", metadata: { logo: { url: "/skills/docker.svg" } } }
+  { slug: "prisma", title: "Prisma", metadata: { logo: { url: "/skills/prisma.svg" } } },
+  { slug: "gemini", title: "Gemini API", metadata: { logo: { url: "/skills/gemini.svg" } } },
+  { slug: "sqlite", title: "SQLite", metadata: { logo: { url: "/skills/sqlite.svg" } } },
+  { slug: "docker", title: "Docker", metadata: { logo: { url: "/skills/docker.svg" } } },
+  { slug: "aws", title: "AWS", metadata: { logo: { url: "/skills/aws.svg" } } },
+  { slug: "python", title: "Python", metadata: { logo: { url: "/skills/python.svg" } } },
+  { slug: "cpp", title: "C++", metadata: { logo: { url: "/skills/cpp.svg" } } },
+  { slug: "sql", title: "SQL", metadata: { logo: { url: "/skills/sql.svg" } } },
+  { slug: "git", title: "Git", metadata: { logo: { url: "/skills/git.svg" } } }
 ]
 
 export const projectsData = [
-  {
-    title: "AI Interviewer",
-    slug: "ai-interviewer",
-    metadata: {
-      type: "Personal",
-      overview: "An intelligent, AI-driven mock interview platform featuring real-time conversational evaluation, dynamic question generation, and detailed performance analytics.",
-      description: "Engineered an end-to-end AI Mock Interviewer platform leveraging Next.js, OpenAI GPT-4, and speech recognition to conduct interactive technical and behavioral interviews. Built dynamic audio-to-text response synthesis, automated scoring, and comprehensive feedback reports to help candidates practice and improve their interviewing skills.",
-      thumbnail: { url: "/projects/ai-interviewer.svg" },
-      primary_color: "#10b981",
-      tech_stack: [
-        { title: "Next.js", metadata: { logo: { url: "/skills/nextjs.svg" } } },
-        { title: "TypeScript", metadata: { logo: { url: "/skills/typescript.svg" } } },
-        { title: "Tailwind", metadata: { logo: { url: "/skills/tailwind.svg" } } },
-        { title: "PostgreSQL", metadata: { logo: { url: "/skills/postgresql.svg" } } }
-      ],
-      live_link: "https://github.com/sankalp-mishra2005",
-      github_repo: "https://github.com/sankalp-mishra2005",
-      features_new: `* **Real-Time Voice AI**: Interactive speech recognition and dynamic audio response synthesis.
-* **Adaptive Questioning**: LLM-driven context evaluation generating follow-up questions tailored to candidate answers.
-* **Automated Scoring**: Detailed feedback metrics analyzing technical depth, response clarity, and confidence.
-* **Performance Dashboard**: Visual progress tracking and historical performance analytics.`,
-      challenges_new: `* **Speech Latency Optimization**: Minimized real-time voice response latency by streaming audio chunks directly to client audio context.
-* **Structured Assessment Schema**: Enforced strict evaluation JSON response schemas using OpenAI function calling for consistent score formatting.`,
-      started_on: "2026-04-01",
-      ended_on: "2026-06-20",
-      highlights: [
-        { url: "/projects/ai-interviewer.svg", metadata: { data: "AI Interview Workspace" }, type: "image/svg+xml" }
-      ],
-      next_project: {
-        slug: "devdeploy",
-        title: "DevDeploy",
-        metadata: {
-          overview: "An automated cloud deployment and container orchestration platform for streamlined CI/CD workflows and instant app previews.",
-          thumbnail: { url: "/projects/devdeploy.svg" },
-          primary_color: "#6366f1"
-        }
-      }
-    }
-  },
   {
     title: "DevDeploy",
     slug: "devdeploy",
     metadata: {
       type: "Personal",
-      overview: "An automated cloud deployment and container orchestration platform for streamlined CI/CD workflows and instant app previews.",
-      description: "Architected DevDeploy, a simplified deployment platform designed to automate containerization, build pipelines, and cloud hosting for web applications. Integrated Docker containers, AWS infrastructure, and webhook triggers to provide zero-downtime rolling updates and custom domain routing.",
+      overview: "A 5-service distributed deployment platform that turns Git repositories into live wildcard-subdomain deployments with Kafka telemetry and real-time logs.",
+      description: "Built a 5-service platform that turns Git repositories into live subdomain deployments through an API, build worker, WebSocket log streamer, reverse proxy, and dashboard. Streamed build telemetry through Kafka / Redpanda to ClickHouse and Socket.IO, separating event ingestion, historical analytics, and real-time client logs. Implemented 3 build execution modes (local process, Docker, AWS ECS Fargate) and wildcard subdomain routing for project asset delivery.",
       thumbnail: { url: "/projects/devdeploy.svg" },
       primary_color: "#6366f1",
       tech_stack: [
         { title: "Node.js", metadata: { logo: { url: "/skills/nodejs.svg" } } },
+        { title: "Next.js", metadata: { logo: { url: "/skills/nextjs.svg" } } },
+        { title: "TypeScript", metadata: { logo: { url: "/skills/typescript.svg" } } },
+        { title: "Kafka / Redpanda", metadata: { logo: { url: "/skills/kafka.svg" } } },
+        { title: "ClickHouse", metadata: { logo: { url: "/skills/clickhouse.svg" } } },
+        { title: "PostgreSQL", metadata: { logo: { url: "/skills/postgresql.svg" } } },
         { title: "Docker", metadata: { logo: { url: "/skills/docker.svg" } } },
-        { title: "AWS", metadata: { logo: { url: "/skills/aws.svg" } } },
-        { title: "React.js", metadata: { logo: { url: "/skills/react.svg" } } }
+        { title: "AWS", metadata: { logo: { url: "/skills/aws.svg" } } }
       ],
-      live_link: "https://github.com/sankalp-mishra2005",
-      github_repo: "https://github.com/sankalp-mishra2005",
-      features_new: `* **One-Click Deployments**: Automated Git repository connection, Docker build trigger, and cloud container hosting.
-* **Live Build Streaming**: Real-time console logs streamed over WebSockets and Redis pub/sub channels.
-* **Custom Domain Routing**: Automatic SSL certificate provisioning and reverse proxy routing.
-* **Environment Management**: Secure secret injection and multi-environment configuration (Staging/Production).`,
-      challenges_new: `* **Multi-Tenant Container Security**: Implemented isolated Docker networks and strict memory/CPU resource caps per deployment sandbox.
-* **High-Concurrency Logging**: Handled fast-flowing build output stdout streams using Redis pub/sub to decouple builder nodes from websocket subscribers.`,
-      started_on: "2026-05-01",
-      ended_on: "2026-07-15",
+      live_link: "https://devdeploy-production.up.railway.app/",
+      github_repo: "https://github.com/sankalp-mishra2005/DevDeploy",
+      features_new: `* **5-Service Distributed Platform**: Independent API server, build worker, WebSocket log streamer, reverse proxy, and dashboard turning Git repos into live deployments.
+* **Kafka & ClickHouse Telemetry**: Streamed build telemetry through Kafka / Redpanda to ClickHouse and Socket.IO, separating event ingestion, historical analytics, and real-time client logs.
+* **3 Build Execution Modes**: Supports isolated build pipelines via local process execution, Docker containers, and AWS ECS Fargate tasks.
+* **Wildcard Subdomain Routing**: Custom reverse proxy handling wildcard subdomain resolution and asset delivery for deployed applications.`,
+      challenges_new: `* **Decoupled Telemetry & Live Streaming**: Separated durable event ingestion from historical analytics and low-latency UI streaming by fanning Kafka / Redpanda events into both ClickHouse and Socket.IO.
+* **Multi-Target Build Orchestration**: Unified cloning, building, status transitions, and log capture across local processes, Docker containers, and AWS ECS Fargate.`,
+      started_on: "2026-07-01",
+      ended_on: "2026-10-15",
       highlights: [
-        { url: "/projects/devdeploy.svg", metadata: { data: "Deployment Dashboard" }, type: "image/svg+xml" }
+        { url: "/projects/devdeploy.svg", metadata: { data: "DevDeploy 5-Service Architecture" }, type: "image/svg+xml" }
+      ],
+      next_project: {
+        slug: "reviewpulse",
+        title: "ReviewPulse",
+        metadata: {
+          overview: "An event-driven AI GitHub Pull Request reviewer with HMAC-SHA256 webhook verification, 4-model Gemini cascade, and analytics dashboard.",
+          thumbnail: { url: "/projects/reviewpulse.svg" },
+          primary_color: "#06b6d4"
+        }
+      }
+    }
+  },
+  {
+    title: "ReviewPulse",
+    slug: "reviewpulse",
+    metadata: {
+      type: "Personal",
+      overview: "An event-driven AI GitHub App that posts line-accurate Gemini PR reviews with HMAC verification, 4-model fallback, and a latency dashboard.",
+      description: "Built an event-driven GitHub App with HMAC-SHA256 webhook verification and context-bounded PR diff chunks (under 30K characters) to generate line-accurate Gemini review comments. Added a 4-model fallback cascade and atomic SQLite deduplication keyed by repository, PR, and commit SHA to prevent duplicate LLM jobs. A live demo PR surfaced 4 inline findings in approximately 20 seconds, paired with a dashboard tracking review latency, defect severity, and outcomes.",
+      thumbnail: { url: "/projects/reviewpulse.svg" },
+      primary_color: "#06b6d4",
+      tech_stack: [
+        { title: "TypeScript", metadata: { logo: { url: "/skills/typescript.svg" } } },
+        { title: "Node.js", metadata: { logo: { url: "/skills/nodejs.svg" } } },
+        { title: "Express.js", metadata: { logo: { url: "/skills/express.svg" } } },
+        { title: "Gemini API", metadata: { logo: { url: "/skills/gemini.svg" } } },
+        { title: "Octokit", metadata: { logo: { url: "/skills/git.svg" } } },
+        { title: "SQLite", metadata: { logo: { url: "/skills/sqlite.svg" } } }
+      ],
+      live_link: "https://pr-reviewer-bot-production-6dc7eae2.up.railway.app/dashboard",
+      github_repo: "https://github.com/sankalp-mishra2005/PR-Reviewer-Bot",
+      features_new: `* **Event-Driven GitHub App**: Verifies webhook signatures via HMAC-SHA256 and splits PR diffs into context-bounded chunks (<30K characters) for line-accurate Gemini review comments.
+* **4-Model Fallback Cascade**: Automatic model fallback chain ensuring uninterrupted reviews under rate limits or transient model errors.
+* **Atomic SQLite Deduplication**: Keyed by repository, PR, and commit SHA to strictly prevent duplicate LLM jobs across webhook redeliveries.
+* **Review Analytics Dashboard**: Surfaced 4 inline findings in ~20s on a live demo PR while tracking review latency, defect severity, and outcomes.`,
+      challenges_new: `* **Context-Bounded Line Accuracy**: Kept diff chunks under 30K characters while preserving exact hunk line offsets so generated findings map cleanly to GitHub inline review positions via Octokit.
+* **Idempotent Webhook Execution**: Prevented duplicate LLM calls under concurrent or retried GitHub webhook deliveries using atomic SQLite constraints on \`(repo, pr, sha)\`.`,
+      started_on: "2026-08-15",
+      ended_on: "2026-10-28",
+      highlights: [
+        { url: "/projects/reviewpulse.svg", metadata: { data: "ReviewPulse Webhook & Inline Review Flow" }, type: "image/svg+xml" }
+      ],
+      next_project: {
+        slug: "hyrd",
+        title: "HYRD",
+        metadata: {
+          overview: "A real-time voice AI interviewer and career intelligence platform streaming 24-kHz PCM audio via Gemini Live API with an ATS scoring engine.",
+          thumbnail: { url: "/projects/hyrd.svg" },
+          primary_color: "#10b981"
+        }
+      }
+    }
+  },
+  {
+    title: "HYRD",
+    slug: "hyrd",
+    metadata: {
+      type: "Personal",
+      overview: "A real-time voice AI interviewer streaming bidirectional 24-kHz PCM audio via Gemini Live API, fused with candidate profiles and an ATS scoring engine.",
+      description: "Built a real-time voice interviewer using Gemini Live API, streaming bidirectional 24-kHz PCM audio over WebSockets with synchronized transcripts. Fused resume, LinkedIn, and GitHub profile data into candidate context, persisted interview conversations, and generated structured feedback. Built an Applicant Tracking System (ATS) scoring engine with 6 weighted dimensions (100 points) and 9 resume compatibility checks, secured with Better Auth.",
+      thumbnail: { url: "/projects/hyrd.svg" },
+      primary_color: "#10b981",
+      tech_stack: [
+        { title: "React.js", metadata: { logo: { url: "/skills/react.svg" } } },
+        { title: "TypeScript", metadata: { logo: { url: "/skills/typescript.svg" } } },
+        { title: "Express.js", metadata: { logo: { url: "/skills/express.svg" } } },
+        { title: "PostgreSQL", metadata: { logo: { url: "/skills/postgresql.svg" } } },
+        { title: "Prisma", metadata: { logo: { url: "/skills/prisma.svg" } } },
+        { title: "Gemini Live API", metadata: { logo: { url: "/skills/gemini.svg" } } }
+      ],
+      live_link: "https://hyrd-frontend-production.up.railway.app/login",
+      github_repo: "https://github.com/sankalp-mishra2005/HYRD",
+      features_new: `* **Real-Time Voice Interviewer**: Streams bidirectional 24-kHz PCM audio over WebSockets via Gemini Live API with synchronized transcripts.
+* **Multi-Source Candidate Context**: Fuses resume, LinkedIn, and GitHub profile data into adaptive interview prompts and structured post-interview feedback.
+* **6-Dimension ATS Scoring Engine**: Evaluates resumes across 6 weighted dimensions (100-point scale) and 9 automated compatibility checks.
+* **Persisted Sessions & Auth**: Stores full interview history and evaluation metrics in PostgreSQL via Prisma with Better Auth.`,
+      challenges_new: `* **Bidirectional 24-kHz Audio Streaming**: Coordinated real-time browser PCM audio capture, WebSocket framing, and Gemini Live API audio playback alongside synchronized live transcripts.
+* **Structured ATS & Profile Fusion**: Unified heterogeneous resume, LinkedIn, and GitHub signals into consistent interview context and deterministic 100-point ATS scoring.`,
+      started_on: "2026-09-01",
+      ended_on: "2026-11-15",
+      highlights: [
+        { url: "/projects/hyrd.svg", metadata: { data: "HYRD Voice Interview & ATS Engine" }, type: "image/svg+xml" }
       ],
       next_project: {
         slug: "virtual-canvas",
@@ -232,8 +278,8 @@ export const projectsData = [
       primary_color: "#1d4ed8",
       tech_stack: [
         { title: "Python", metadata: { logo: { url: "/skills/python.svg" } } },
-        { title: "OpenCV", metadata: { logo: { url: "/skills/python.svg" } } },
-        { title: "NumPy", metadata: { logo: { url: "/skills/python.svg" } } },
+        { title: "OpenCV", metadata: { logo: { url: "/skills/opencv.svg" } } },
+        { title: "NumPy", metadata: { logo: { url: "/skills/numpy.svg" } } },
         { title: "MediaPipe", metadata: { logo: { url: "/skills/python.svg" } } }
       ],
       live_link: "https://github.com/sankalp-mishra2005",
@@ -250,51 +296,12 @@ export const projectsData = [
         { url: "/projects/virtual-canvas.svg", metadata: { data: "Virtual Drawing Demo" }, type: "image/svg+xml" }
       ],
       next_project: {
-        slug: "skillconnect",
-        title: "SkillConnect",
+        slug: "devdeploy",
+        title: "DevDeploy",
         metadata: {
-          overview: "A full-stack MERN platform designed for professional profile creation, real-time freelance collaboration, and secure authentication.",
-          thumbnail: { url: "/projects/skillconnect.svg" },
-          primary_color: "#6d28d9"
-        }
-      }
-    }
-  },
-  {
-    title: "SkillConnect",
-    slug: "skillconnect",
-    metadata: {
-      type: "Personal",
-      overview: "A full-stack MERN platform designed for professional profile creation, real-time freelance collaboration, and secure authentication.",
-      description: "Architected a full-stack MERN platform for professional profile creation and freelance collaboration. Implemented secure authentication protocols using JSON Web Tokens (JWT) for robust user data protection. Designed responsive UI components and integrated RESTful APIs to ensure fluid data synchronization and user engagement. Managed complex datasets and collaboration requests by leveraging MongoDB for scalable data storage.",
-      thumbnail: { url: "/projects/skillconnect.svg" },
-      primary_color: "#6d28d9",
-      tech_stack: [
-        { title: "MongoDB", metadata: { logo: { url: "/skills/mongodb.svg" } } },
-        { title: "Express.js", metadata: { logo: { url: "/skills/nodejs.svg" } } },
-        { title: "React.js", metadata: { logo: { url: "/skills/react.svg" } } },
-        { title: "Node.js", metadata: { logo: { url: "/skills/nodejs.svg" } } }
-      ],
-      live_link: "https://github.com/sankalp-mishra2005",
-      github_repo: "https://github.com/sankalp-mishra2005",
-      features_new: `* **Freelancer Profiles**: Professional portfolios with rich text editing and showcases.
-* **JWT Authentication**: High-security, encrypted cookies and token rotations.
-* **Collaboration Workspace**: Easy client-freelancer connections and proposal workflows.
-* **REST APIs**: Fast endpoints built on Express.js and validated with Zod.`,
-      challenges_new: `* **Data Concurrency**: Handled simultaneous collaboration invites by designing atomic database operations in MongoDB.
-* **State Management**: React state synchronization between layout sheets, forms, and client dashboard view.`,
-      started_on: "2026-03-20",
-      ended_on: "2026-05-30",
-      highlights: [
-        { url: "/projects/skillconnect.svg", metadata: { data: "Collaboration Dashboard" }, type: "image/svg+xml" }
-      ],
-      next_project: {
-        slug: "ai-interviewer",
-        title: "AI Interviewer",
-        metadata: {
-          overview: "An intelligent, AI-driven mock interview platform featuring real-time conversational evaluation, dynamic question generation, and detailed performance analytics.",
-          thumbnail: { url: "/projects/ai-interviewer.svg" },
-          primary_color: "#10b981"
+          overview: "A 5-service distributed deployment platform that turns Git repositories into live wildcard-subdomain deployments with Kafka telemetry and real-time logs.",
+          thumbnail: { url: "/projects/devdeploy.svg" },
+          primary_color: "#6366f1"
         }
       }
     }

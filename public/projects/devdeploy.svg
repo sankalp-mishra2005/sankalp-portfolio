@@ -6,19 +6,37 @@
     </linearGradient>
   </defs>
   <rect width="100%" height="100%" fill="url(#p-dd)"/>
-  <circle cx="400" cy="300" r="150" fill="#6366f1" fill-opacity="0.25" filter="blur(60px)"/>
-  <rect x="150" y="100" width="500" height="350" rx="16" fill="#131728" stroke="#6366f1" stroke-width="4" fill-opacity="0.85"/>
+  <circle cx="400" cy="290" r="170" fill="#6366f1" fill-opacity="0.22" filter="blur(60px)"/>
+  <rect x="130" y="90" width="540" height="365" rx="16" fill="#131728" stroke="#6366f1" stroke-width="3.5" fill-opacity="0.9"/>
   <!-- Terminal Header -->
-  <rect x="150" y="100" width="500" height="40" rx="16" fill="#1e243b"/>
-  <circle cx="180" cy="120" r="6" fill="#ef4444"/>
-  <circle cx="200" cy="120" r="6" fill="#f59e0b"/>
-  <circle cx="220" cy="120" r="6" fill="#10b981"/>
-  <!-- Terminal Content / Nodes -->
-  <text x="180" y="180" font-family="monospace" font-size="16" fill="#818cf8">$ devdeploy deploy --prod</text>
-  <text x="180" y="215" font-family="monospace" font-size="14" fill="#34d399">✔ Building Docker image... done</text>
-  <text x="180" y="245" font-family="monospace" font-size="14" fill="#34d399">✔ Pushing to container registry... done</text>
-  <text x="180" y="275" font-family="monospace" font-size="14" fill="#34d399">✔ Provisioning SSL &amp; Routing... done</text>
-  <text x="180" y="315" font-family="monospace" font-size="16" font-weight="bold" fill="#60a5fa">🚀 Live at https://app.devdeploy.io</text>
-  <text x="400" y="520" font-family="sans-serif" font-size="32" font-weight="bold" fill="#ffffff" text-anchor="middle">DevDeploy</text>
-  <text x="400" y="560" font-family="sans-serif" font-size="18" fill="#c7d2fe" text-anchor="middle">Automated Cloud Deployment &amp; CI/CD Orchestration</text>
+  <rect x="130" y="90" width="540" height="42" rx="16" fill="#1e243b"/>
+  <circle cx="160" cy="111" r="6" fill="#ef4444"/>
+  <circle cx="180" cy="111" r="6" fill="#f59e0b"/>
+  <circle cx="200" cy="111" r="6" fill="#10b981"/>
+  <text x="400" y="116" font-family="monospace" font-size="13" fill="#94a3b8" text-anchor="middle">devdeploy — 5-service pipeline</text>
+  <!-- Service Architecture Pills -->
+  <rect x="160" y="155" width="96" height="34" rx="8" fill="#1e293b" stroke="#818cf8" stroke-width="1.5"/>
+  <text x="208" y="177" font-family="sans-serif" font-size="12" font-weight="600" fill="#e0e7ff" text-anchor="middle">API Server</text>
+  <line x1="256" y1="172" x2="278" y2="172" stroke="#6366f1" stroke-width="2"/>
+  <rect x="278" y="155" width="112" height="34" rx="8" fill="#1e293b" stroke="#f97316" stroke-width="1.5"/>
+  <text x="334" y="177" font-family="sans-serif" font-size="12" font-weight="600" fill="#ffedd5" text-anchor="middle">Kafka / Redpanda</text>
+  <line x1="390" y1="172" x2="412" y2="172" stroke="#6366f1" stroke-width="2"/>
+  <rect x="412" y="155" width="106" height="34" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="465" y="177" font-family="sans-serif" font-size="12" font-weight="600" fill="#e0f2fe" text-anchor="middle">Build Worker</text>
+  <line x1="518" y1="172" x2="540" y2="172" stroke="#6366f1" stroke-width="2"/>
+  <rect x="540" y="155" width="100" height="34" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1.5"/>
+  <text x="590" y="177" font-family="sans-serif" font-size="12" font-weight="600" fill="#d1fae5" text-anchor="middle">Reverse Proxy</text>
+  <!-- Terminal Logs -->
+  <text x="160" y="226" font-family="monospace" font-size="14" fill="#818cf8">$ devdeploy deploy --mode=ecs-fargate</text>
+  <text x="160" y="258" font-family="monospace" font-size="13.5" fill="#34d399">[worker] Built image via Docker / ECS Fargate</text>
+  <text x="160" y="288" font-family="monospace" font-size="13.5" fill="#fbbf24">[telemetry] Streamed logs to ClickHouse &amp; Socket.IO</text>
+  <text x="160" y="318" font-family="monospace" font-size="13.5" fill="#34d399">[proxy] Wildcard subdomain route active</text>
+  <!-- Live Banner -->
+  <rect x="160" y="348" width="480" height="44" rx="10" fill="#312e81" fill-opacity="0.6" stroke="#6366f1" stroke-width="1.5"/>
+  <circle cx="184" cy="370" r="5" fill="#10b981"/>
+  <text x="200" y="375" font-family="monospace" font-size="14" font-weight="bold" fill="#93c5fd">LIVE: https://devdeploy-production.up.railway.app</text>
+  <!-- Badges -->
+  <text x="160" y="426" font-family="monospace" font-size="12" fill="#94a3b8">Local · Docker · AWS ECS Fargate  |  ClickHouse  |  PostgreSQL</text>
+  <text x="400" y="518" font-family="sans-serif" font-size="32" font-weight="bold" fill="#ffffff" text-anchor="middle">DevDeploy</text>
+  <text x="400" y="556" font-family="sans-serif" font-size="18" fill="#c7d2fe" text-anchor="middle">Distributed Deployment Platform</text>
 </svg>
